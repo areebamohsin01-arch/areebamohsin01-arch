@@ -51,5 +51,39 @@
 | **Old Age Home Management** | Desktop system for resident registration, medical records & role-based access | C#, SQL, Windows Forms |
 
 ---
+
+## 📋 Experience
+
+**IT Intern — Sui Northern Gas Pipelines Limited (SNGPL)** *(2025)*
+> Worked in a large-scale enterprise IT environment — monitored networks, assisted in hardware maintenance, and observed real-world applications of networking and system support.
+
+---
+
+## 📜 Certifications
+
+- 🎓 **UI/UX Design with Figma** — Coursera (2025)
+- 🗄️ **MongoDB Workshop** — Workshop Certificate (2025)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=areebamohsin01-arch&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=areebamohsin01-arch&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+---
+
+## 🌱 Currently
+
+- 📚 Completing 6th semester of BS Computer Science
+- 🔧 Expanding ParaHealth with more sensor integrations
+- 🎨 Deepening UI/UX skills via Figma
+
+---
+
+*"Pre-medical student turned CS developer — I switched paths and never looked back."*
+---
 ## 📫 Contact
 Email: areebamohsin01@gmail.com
