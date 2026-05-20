@@ -66,19 +66,9 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=areebamohsin01-arch&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=areebamohsin01-arch&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
-
----
-
 ## 🌱 Currently
 
 - 📚 Completing 6th semester of BS Computer Science
-- 🔧 Expanding ParaHealth with more sensor integrations
 - 🎨 Deepening UI/UX skills via Figma
 
 ---
