@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Areeba Mohsin 👋
 
-<!--
-**areebamohsin01-arch/areebamohsin01-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at National Textile University (CGPA: 3.59/4.0).  
+I build IoT/Embedded systems (ESP32 + sensors), web projects, and Python desktop apps.
 
-Here are some ideas to get you started:
+## 🔥 Featured Projects
+- ParaHealth (ESP32 IoT Health Monitoring System)
+- Sugar Overdose (E-Commerce Bakery Website)
+- Hospital Network Security Design (VLANs + ASA + ACLs)
+- Bus Validation Pass System (QR + OpenCV + SQLite)
+- Old Age Home Management System (C# Windows Forms)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech Stack
+**Languages:** Python, C#, C++, JavaScript, SQL, Assembly/MIPS  
+**IoT:** ESP32, DHT11, Blynk  
+**Web:** HTML, CSS, Tailwind, JS (LocalStorage)  
+**Networking:** VLANs, ACLs, Cisco Packet Tracer, ASA Firewall  
+**DB:** SQLite, MongoDB
+
+## 📫 Contact
+Email: areebamohsin01@gmail.com
